@@ -1,8 +1,8 @@
 ## Hola, soy Miriam 🍀
 
 👩‍💻 Estudiante de Ingeniería Informática en la UAX<br/>
-🫧 He realizado diferentes proyectos informáticos de apps móviles o diferentes proyectos en JAVA, Python y programación web.<br/>
-🙋‍♀️ Estoy abierta a colaborar para hacer algun proyecto
+🫧 He realizado diferentes proyectos informáticos de apps móviles o diferentes proyectos en JAVA, Python y programación web<br/>
+🙋‍♀️ Estoy abierta a colaborar para hacer algun proyecto<br/>
 📬 Mi perfil profesional: www.linkedin.com/in/miriam-blanco-ponce-979005267<br/>
 
 # 💻 Tech Stack:
